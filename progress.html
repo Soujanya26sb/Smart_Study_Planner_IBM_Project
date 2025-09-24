@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progress | Smart Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard-style.css">
+    <script src="validation.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <h1 class="logo">Smart Study Planner</h1>
+            <nav>
+                <a href="dashboard.html" class="nav-link">Dashboard</a>
+                <a href="profile.html" class="nav-link">Profile</a>
+                <a href="#" id="logout-btn" class="nav-link">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="dashboard-wrapper">
+        <section class="progress-container">
+            <h2>Your Progress</h2>
+            <div class="progress-card">
+                <h3>Tasks Summary</h3>
+                <div class="summary-item">
+                    <p>Total Tasks: <span id="total-tasks">0</span></p>
+                </div>
+                <div class="summary-item">
+                    <p>Completed Tasks: <span id="completed-tasks">0</span></p>
+                </div>
+                <div class="summary-item">
+                    <p>Upcoming Tasks: <span id="upcoming-tasks">0</span></p>
+                </div>
+            </div>
+
+            <div class="progress-card mt-4">
+                <h3>Upcoming Deadlines</h3>
+                <ul id="upcoming-deadlines-list" class="deadline-list">
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Smart Study Planner. All rights reserved.</p>
+    </footer>
+</body>
+</html>

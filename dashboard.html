@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Smart Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard-style.css">
+    <script src="validation.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <h1 class="logo">SMART STUDY PLANNER</h1>
+            <nav>
+                <a href="progress.html" class="nav-link">Progress</a>
+                <a href="profile.html" class="nav-link">Profile</a>
+                <a href="#" id="logout-btn" class="nav-link">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="dashboard-wrapper">
+        <aside class="sidebar">
+            <h2>Add New Task</h2>
+            <form id="task-form">
+                <input type="text" id="task-title" placeholder="Task Title" required>
+                <textarea id="task-description" placeholder="Description (optional)"></textarea>
+                <input type="date" id="task-due-date" required>
+                <select id="task-priority">
+                    <option value="high">High Priority</option>
+                    <option value="medium">Medium Priority</option>
+                    <option value="low">Low Priority</option>
+                </select>
+                <button type="submit">Add Task</button>
+            </form>
+        </aside>
+
+        <section class="task-board">
+            <h2>Your Study Tasks</h2>
+            <div id="task-list" class="task-list">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Smart Study Planner. All rights reserved.</p>
+    </footer>
+</body>
+</html>

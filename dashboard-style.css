@@ -1,0 +1,387 @@
+/* General Dashboard Layout */
+body {
+    background-image: url(mobile-phone-with-felt-tip-pens-bulldog-paper-clips-eyeglasses-notebooks-beige-background.jpg);
+    background-color: #f0f2f5;
+    overflow: auto;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 10px 40px;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-color);
+}
+
+#logout-btn {
+    padding: 8px 16px;
+    background-color: #dc3545;
+    color: var(--base-color);
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+#logout-btn:hover {
+    background-color: #c82333;
+}
+
+.dashboard-wrapper {
+    display: flex;
+    flex: 1;
+    padding: 20px;
+    gap: 20px;
+}
+
+.sidebar, .task-board {
+    background-color: var(--base-color);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.sidebar {
+    width: 300px;
+    flex-shrink: 0;
+}
+
+.task-board {
+    flex-grow: 1;
+}
+
+/* Task Form Styles */
+#task-form {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#task-form input,
+#task-form textarea,
+#task-form select {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 1rem;
+    color: var(--text-color);
+}
+
+#task-form textarea {
+    resize: vertical;
+}
+
+#task-form button {
+    background-color: var(--accent-color);
+    color: white;
+    font-weight: 600;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#task-form button:hover {
+    background-color: var(--text-color);
+}
+
+/* Task Card Styles */
+.task-list {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    margin-top: 20px;
+}
+
+.task-card {
+    background: var(--input-color);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    border-left: 5px solid;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.task-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.task-card.high { border-color: #e74c3c; }
+.task-card.medium { border-color: #f39c12; }
+.task-card.low { border-color: #2ecc71; }
+
+.task-card h3 {
+    margin-top: 0;
+    font-size: 1.2rem;
+}
+
+.task-card p {
+    font-size: 0.9rem;
+    color: #666;
+    margin: 0.5rem 0;
+}
+
+.task-card .due-date {
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.task-actions {
+    margin-top: 15px;
+    text-align: right;
+}
+
+.task-actions button {
+    font-size: 0.8rem;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #dc3545;
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+.task-actions button:hover {
+    background-color: #c82333;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    color: #888;
+    font-size: 0.8rem;
+    margin-top: auto;
+}
+
+@media (max-width: 768px) {
+    .dashboard-wrapper {
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    .sidebar {
+        flex: 1;
+        width: 100%;
+    }
+}
+
+/* Add to dashboard-style.css */
+/* Add to dashboard-style.css */
+.profile-photo-container {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 1.5rem;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid #ccc;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#profile-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* This scales the image to fit without distortion */
+    display: block;
+}
+
+#photo-upload {
+    display: none;
+}
+
+.photo-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.profile-photo-container:hover .photo-overlay {
+    opacity: 1;
+}
+
+.photo-overlay svg {
+    width: 40px;
+    height: 40px;
+}
+.profile-card {
+    border: 1px solid #eee;
+    padding: 1.5rem;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.profile-info p {
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+.nav-link {
+    color: var(--text-color);
+    text-decoration: none;
+    padding: 8px 16px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+    color: var(--accent-color);
+}
+
+/* Styling for the "Complete" button */
+.complete-btn {
+    background-color: #28a745; /* A green color for success */
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    transition: background-color 0.3s ease;
+}
+
+.complete-btn:hover {
+    background-color: #218838;
+}
+
+/* Visual style for a completed task */
+.task-card.completed {
+    background-color: #e9f5ee; /* A lighter shade of green */
+    border-left: 5px solid #28a745;
+    opacity: 0.7;
+}
+
+.task-card.completed h3,
+.task-card.completed p {
+    text-decoration: line-through;
+}
+
+/* --- Task Actions & Buttons --- */
+.task-actions {
+    margin-top: 15px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px; /* Adds space between buttons */
+}
+
+/* Style for the "Complete" button */
+.complete-btn {
+    background-color: #28a745;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.complete-btn:hover {
+    background-color: #218838;
+}
+
+/* Style for the "Delete" icon/button */
+.delete-btn {
+    background-color: transparent; /* Make the button transparent */
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    font-size: 1.2rem; /* Larger icon size */
+    color: #dc3545; /* Red color for delete action */
+    transition: color 0.3s ease;
+}
+
+.delete-btn:hover {
+    color: #c82333; /* Darker red on hover */
+}
+
+/* Add to dashboard-style.css */
+.progress-container {
+    background-color: var(--base-color);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    flex-grow: 1;
+}
+
+.progress-card {
+    border: 1px solid #eee;
+    padding: 1.5rem;
+    border-radius: 10px;
+}
+
+.summary-item {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.summary-item:last-child {
+    border-bottom: none;
+}
+
+.summary-item p {
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin: 0;
+}
+
+.summary-item span {
+    font-weight: 700;
+    color: var(--accent-color);
+}
+
+.deadline-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 1rem;
+}
+
+.deadline-item {
+    background-color: var(--input-color);
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 500;
+}
+
+.deadline-item.high { border-left: 5px solid #e74c3c; }
+.deadline-item.medium { border-left: 5px solid #f39c12; }
+.deadline-item.low { border-left: 5px solid #2ecc71; }
