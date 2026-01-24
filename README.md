@@ -1,151 +1,102 @@
-🧠 Quiz Portal Application
-Java Swing Desktop Application with MySQL Integration
+Smart Study Planner
 
-A desktop-based Quiz Portal Application developed using Java (Swing GUI) with MySQL database connectivity via JDBC.
-The project is built and executed using Eclipse IDE and XAMPP (MySQL Server).
+A front-end web application prototype designed to help students organize their study workflow through a clean interface, basic authentication pages, progress tracking views, and responsive dashboard layouts.
 
-This application demonstrates core Java concepts, GUI programming, and database interaction.
-It is designed strictly for learning and academic practice, not for production use.
-
-📌 Project Overview
-
-The Quiz Portal allows users to:
-
-Register into the system
-Log in using valid credentials
-Read quiz rules before starting
-Attempt a multiple-choice quiz
-View the final score after submission
+This project was developed as part of an IBM academic project and focuses on UI/UX, form validation, and structured page flow, rather than backend or AI-based scheduling.
 
 🚀 Features
 
-User Registration and Login system
-Graphical User Interface using Java Swing
-MySQL database integration using JDBC
-Quiz rules screen before starting
-Multiple-choice questions
-Automatic score calculation
+User Authentication UI
+
+Signup and login pages
+
+Client-side form validation using JavaScript
+
+Dashboard Interface
+
+Centralized study dashboard layout
+
+Clean, minimal design for usability
+
+Progress Tracking Page
+
+Visual structure for monitoring study progress
+
+Profile Page
+
+User profile layout for personal information
+
+Responsive Design
+
+Optimized for desktop and basic mobile views
 
 🛠️ Technologies Used
-Programming & Tools
 
-Java – Core programming language
-Java Swing – GUI development
-MySQL – Database
-JDBC – Database connectivity
-Eclipse IDE – Development environment
-XAMPP – MySQL server
+HTML5 – Structure and layout
 
-🧑‍💻 Development Environment
+CSS3 – Styling and responsive design
 
-IDE: Eclipse
-Database Server: XAMPP (MySQL)
-JDK Version: JDK 8 or higher
-Operating System: Windows (Recommended)
+JavaScript (Vanilla) – Form validation and basic interactivity
 
-📁 Project Structure
-
-Quiz-Portal-main/
+📂 Project Structure
+Smart_Study_Planner_IBM_Project/
 │
-├── quiz/
-│ ├── src/
-│ │ └── quiz/
-│ │ ├── Login.java
-│ │ ├── loginpage.java
-│ │ ├── RegistrationForm.java
-│ │ ├── Rules.java
-│ │ ├── Quiz.java
-│ │ ├── create_db.java
-│ │ └── create_table.java
+├── index.html              # Signup page
+├── login.html              # Login page
+├── dashboard.html          # Main dashboard
+├── progress.html           # Progress tracking page
+├── profile.html            # User profile page
 │
-│ └── bin/
+├── style.css               # Global styles
+├── dashboard-style.css     # Dashboard-specific styles
+├── validation.js           # Client-side form validation
 │
+├── images/                 # Backgrounds and icons
 └── README.md
 
-🗄️ Database Configuration (Using XAMPP)
-Step 1: Start MySQL Server
+▶️ How to Run the Project
 
-Open XAMPP Control Panel
-Start MySQL
+Download or clone the repository:
 
-Step 2: Create Database and Tables
-
-Run the following Java files once from Eclipse:
-
-create_db.java – Creates the database
-create_table.java – Creates required tables
-
-Step 3: Database Credentials
-
-Ensure MySQL credentials inside Java files match your XAMPP setup:
-
-String url = "jdbc:mysql://localhost:3306/quiz";
-String user = "root";
-String password = "";
+git clone https://github.com/your-username/Smart_Study_Planner_IBM_Project.git
 
 
-Default XAMPP configuration uses root with no password.
+Open index.html in any modern web browser.
 
-▶️ How to Run the Project in Eclipse
+Navigate through the signup, login, and dashboard pages.
 
-Clone the repository:
+No server or installation required — this is a static front-end project.
 
-git clone https://github.com/your-username/Quiz-Portal.git
+⚠️ Current Limitations (Be Honest)
 
+No backend integration
 
-Open Eclipse
-File → Import → Existing Projects into Workspace
+No database or user persistence
 
-Add MySQL Connector/J (JDBC Driver):
+No real “smart” scheduling or AI logic
 
-Right-click project → Build Path → Configure Build Path
-Add mysql-connector-java.jar
+Authentication is UI-only
 
-Ensure XAMPP MySQL is running
+Progress tracking is visual, not functional
 
-Run the application by executing:
+This is intentional for the project scope.
 
-loginpage.java
-or
-Login.java
+📌 Future Enhancements
 
-🧪 Application Flow
+If this were taken seriously beyond a demo, next steps should include:
 
-Register a new user
-Log in with registered credentials
-Read quiz rules
-Start the quiz
-Submit answers
-View final score
+Backend integration (Node.js / Flask / Django)
 
-⚠️ Known Limitations (Honest Section)
+Database support (MongoDB / PostgreSQL)
 
-This project is intentionally simple and not production-ready.
+Real study scheduling logic
 
-Passwords are stored in plain text
-Database credentials are hardcoded
-No MVC architecture
-No admin panel
-Quiz questions are static
-Desktop-only application
+AI-based study recommendations
 
-Do not use this project for real users or sensitive data.
+User authentication with sessions
 
-🔧 Future Enhancements
+Analytics-driven progress tracking
 
-Implement password hashing using BCrypt
-Apply MVC architecture
-Store quiz questions dynamically in the database
-Add timer-based quizzes
-Create an admin panel for managing questions
-Convert to a web application using Spring Boot and React
+📄 License
 
-📜 License
-
-This project is licensed under the MIT License.
-Free to use for learning and academic purposes.
-
-👤 Author
-
-Souj
-Java Developer
+This project is created for educational purposes as part of an IBM academic initiative.
